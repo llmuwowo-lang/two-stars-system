@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Expense</h2>
+
+<p style="color:green;">{{ message }}</p>
+
+<form method="POST">
+    Description: <input type="text" name="description"><br>
+    Amount: <input type="number" step="0.01" name="amount"><br>
+    <button type="submit">Add</button>
+</form>
+{% endblock %}

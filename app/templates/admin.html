@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Admin Dashboard</h2>
+
+<p>Welcome, {{ current_user.username }}</p>
+
+<p>Use the navigation bar to manage the system.</p>
+
+<ul>
+    <li>✔ Manage Users</li>
+    <li>✔ Manage Stock</li>
+    <li>✔ View Sales</li>
+    <li>✔ Track Finance</li>
+</ul>
+
+{% endblock %}

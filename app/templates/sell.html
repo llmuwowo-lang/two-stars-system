@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Sell Item</h2>
+
+<p style="color:green;">{{ message }}</p>
+
+<form method="POST">
+    Item:
+    <select name="item_id">
+        {% for item in items %}
+        <option value="{{ item.id }}">
+            {{ item.name }} (Stock: {{ item.quantity }})
+        </option>
+        {% endfor %}
+    </select><br>
+
+    Quantity: <input type="number" name="quantity"><br>
+    <button type="submit">Sell</button>
+</form>
+{% endblock %}

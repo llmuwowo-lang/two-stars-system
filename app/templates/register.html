@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Register</h2>
+
+<p style="color:red;">{{ message }}</p>
+
+<form method="POST">
+    Username: <input type="text" name="username"><br>
+    Password: <input type="password" name="password"><br>
+    Role:
+    <select name="role">
+        <option value="admin">Admin</option>
+        <option value="staff">Staff</option>
+    </select><br>
+    <button type="submit">Register</button>
+</form>
+{% endblock %}

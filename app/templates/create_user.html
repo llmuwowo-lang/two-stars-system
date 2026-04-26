@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Create User (Admin Only)</h2>
+
+<p style="color:green;">{{ message }}</p>
+
+<form method="POST">
+    Username: <input type="text" name="username"><br>
+    Password: <input type="password" name="password"><br>
+    Role:
+    <select name="role">
+        <option value="admin">Admin</option>
+        <option value="staff">Staff</option>
+    </select><br>
+    <button type="submit">Create User</button>
+</form>
+
+<a href="{{ url_for('main.admin') }}">Back to Dashboard</a>
+{% endblock %}
